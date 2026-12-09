@@ -16,7 +16,7 @@ Hi! I am a final-year PhD student at the [University of Würzburg](https://www.i
     <tbody>
         <tr>
             <td class="left-column">August, 2026</td>
-            <td class="right-column">Our paper <i>"Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs"</i> (with <a href="https://sites.google.com/view/goranglavas">Goran Glavaš</a>) was accepted to <b>EMNLP 2026</b>!</td>
+            <td class="right-column">Our paper <a href="https://aclanthology.org/2026.emnlp-main.2389/"><i>"Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs"</i></a> (with <a href="https://sites.google.com/view/goranglavas">Goran Glavaš</a>) was accepted to <b>EMNLP 2026</b>!</td>
         </tr>
         <tr>
             <td class="left-column">June, 2026</td>
