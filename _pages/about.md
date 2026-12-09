@@ -22,5 +22,10 @@ Hi! I am a final-year PhD student at the [University of Würzburg](https://www.i
             <td class="left-column">June, 2026</td>
             <td class="right-column">I started my Applied Scientist internship at <b>Amazon Music</b> in Berlin.</td>
         </tr>
+        <tr>
+            <td class="left-column">August, 2026</td>
+            <td class="right-column">Our paper <a href="https://aclanthology.org/2026.findings-acl.1909/"><i>"
+One Script Instead of Hundreds? On Pretraining Romanized Encoder Language Models"</i></a> (with <a href="https://lennartkeller.org/">Lennart Keller</a> and <a href="https://sites.google.com/view/goranglavas">Goran Glavaš</a>) was accepted to <b>Findings of ACL 2025</b>!</td>
+        </tr>
     </tbody>
 </table>
