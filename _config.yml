@@ -82,7 +82,7 @@ analytics:
 # Site Author
 author:
   name             : "Benedikt Ebing"
-  avatar           : "profile.png"  # put your photo at images/profile.png
+  avatar           : "profile.jpg"
   bio              : "PhD student at the University of Würzburg"
   location         : "Würzburg, Germany"
   employer         : 
